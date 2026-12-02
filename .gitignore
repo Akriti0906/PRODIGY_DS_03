@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Notebook and editor files
+.ipynb_checkpoints/
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Web app (created automatically)
+instance/
+app_data/
